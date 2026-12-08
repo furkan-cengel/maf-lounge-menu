@@ -2858,19 +2858,17 @@
       }
     },
     {
-      "id": "item-mwnl3x23",
+      "id": "item-mxei8ud0",
       "cat": "new-kampanyali",
-      "price": 450,
+      "price": 300,
       "tr": {
-        "name": "ET WRAP DÜRÜM",
+        "name": "SAN SEBASTİAN ",
         "desc": null
       },
       "en": {
-        "name": "ET WRAP",
+        "name": "SAN SEBASTİAN ",
         "desc": null
-      },
-      "badge": "New",
-      "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795094859376-8bda3a24.jpg"
+      }
     },
     {
       "id": "item-mr7tmlx0",
@@ -2885,6 +2883,21 @@
         "desc": null
       },
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1783270752181-5024b624.jpg"
+    },
+    {
+      "id": "item-mwnl3x23",
+      "cat": "new-kampanyali",
+      "price": 450,
+      "tr": {
+        "name": "ET WRAP DÜRÜM",
+        "desc": null
+      },
+      "en": {
+        "name": "ET WRAP",
+        "desc": null
+      },
+      "badge": "New",
+      "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795094859376-8bda3a24.jpg"
     },
     {
       "id": "item-mwnla6wy",
@@ -2932,6 +2945,20 @@
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795096111457-5481391a.jpg"
     },
     {
+      "id": "item-mwno8484",
+      "cat": "burgers",
+      "price": 450,
+      "tr": {
+        "name": "SMASH BURGER",
+        "desc": null
+      },
+      "en": {
+        "name": "SMASH BURGER",
+        "desc": null
+      },
+      "badge": "New"
+    },
+    {
       "id": "item-mwnomw2u",
       "cat": "new-kampanyali",
       "price": 400,
@@ -2945,20 +2972,6 @@
       },
       "badge": "New",
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102442246-5259934b.jpg"
-    },
-    {
-      "id": "item-mwno8484",
-      "cat": "burgers",
-      "price": 450,
-      "tr": {
-        "name": "SMASH BURGER",
-        "desc": null
-      },
-      "en": {
-        "name": "SMASH BURGER",
-        "desc": null
-      },
-      "badge": "New"
     },
     {
       "id": "item-mwnlrl0j",
@@ -3081,21 +3094,6 @@
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102431767-3288e1d8.jpg"
     },
     {
-      "id": "item-mwnou5yh",
-      "cat": "new-kampanyali",
-      "price": 300,
-      "tr": {
-        "name": "TAVUKSUZ SOSLU MAKARNA",
-        "desc": null
-      },
-      "en": {
-        "name": "Kampanyalı",
-        "desc": null
-      },
-      "badge": "Kampanyalı",
-      "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102452046-07c7b676.jpg"
-    },
-    {
       "id": "item-mwnppg6o",
       "cat": "pizzalar",
       "price": 400,
@@ -3111,17 +3109,19 @@
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102551826-bcc16c19.jpg"
     },
     {
-      "id": "item-mxei8ud0",
+      "id": "item-mwnou5yh",
       "cat": "new-kampanyali",
       "price": 300,
       "tr": {
-        "name": "SAN SEBASTİAN ",
+        "name": "TAVUKSUZ SOSLU MAKARNA",
         "desc": null
       },
       "en": {
-        "name": "SAN SEBASTİAN ",
+        "name": "Kampanyalı",
         "desc": null
-      }
+      },
+      "badge": "Kampanyalı",
+      "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102452046-07c7b676.jpg"
     }
   ]
 }
