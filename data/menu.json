@@ -3109,6 +3109,19 @@
       },
       "badge": "New",
       "image": "https://raw.githubusercontent.com/furkan-cengel/maf-lounge-menu/main/public/images/1795102551826-bcc16c19.jpg"
+    },
+    {
+      "id": "item-mxei8ud0",
+      "cat": "new-kampanyali",
+      "price": 300,
+      "tr": {
+        "name": "SAN SEBASTİAN ",
+        "desc": null
+      },
+      "en": {
+        "name": "SAN SEBASTİAN ",
+        "desc": null
+      }
     }
   ]
 }
